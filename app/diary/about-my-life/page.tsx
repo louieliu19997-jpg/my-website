@@ -91,6 +91,7 @@ export default function AboutMyLifePage() {
             </p>
 
             <p className="mt-4 leading-8 text-zinc-700">
+              添加新的笔记内容 苹果
             </p>
 
             <p className="mt-4 leading-8 text-zinc-700">
