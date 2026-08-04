@@ -91,7 +91,8 @@ export default function AboutMyLifePage() {
             </p>
 
             <p className="mt-4 leading-8 text-zinc-700">
-              添加新的笔记内容 苹果
+                时常在想阴劫为什么要这么为难我，看不上我，我可以走，也提出多次退学，但是不同意；不同意还不好好管，瞎点方向，经常性
+                让我做内容，然后就不认可，内容废掉，博士四年换了七八个方向。
             </p>
 
             <p className="mt-4 leading-8 text-zinc-700">
